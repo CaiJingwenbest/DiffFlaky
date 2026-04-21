@@ -1,0 +1,2 @@
+Accuracy,AUC,TP,FN,FP,TN,precision,recall,F1_score
+0.9203754728435997,0.5,565,159,74,20615,88,78,83

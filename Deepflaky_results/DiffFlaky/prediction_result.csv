@@ -1,0 +1,2 @@
+Model,cross_validation,balance_type,numTrees,features_structure,IG_min,num_satsifiedFeatures,classifier,TP,FN,FP,TN,precision,recall,F1_score,AUC
+CrossAllProjects,StratifiedKFold,SMOTE,250,Combined-Features,0.01,782,XGBoost,704,20,12,20677,98,97,98,100

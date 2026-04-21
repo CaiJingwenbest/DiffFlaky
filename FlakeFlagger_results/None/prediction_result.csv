@@ -1,0 +1,2 @@
+Model,cross_validation,balance_type,numTrees,features_structure,IG_min,num_satsifiedFeatures,classifier,TP,FN,FP,TN,precision,recall,F1_score,AUC
+CrossAllProjects,StratifiedKFold,None,250,Flake-Flagger-Features,0.01,14,RF,409,315,77,20612,84,56,68,78
